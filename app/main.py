@@ -11,10 +11,10 @@ from contextlib import asynccontextmanager
 import httpx
 from datetime import datetime
 
-from wordpress_client import WordPressClient
-from claude_planner import ClaudePlanner
-from task_processor import TaskProcessor
-from notifications import TelegramNotifier
+from app.wordpress_client import WordPressClient
+from app.claude_planner import ClaudePlanner
+from app.task_processor import TaskProcessor
+from app.notifications import TelegramNotifier
 
 # Logging
 logging.basicConfig(level=logging.INFO)
